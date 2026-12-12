@@ -1,83 +1,180 @@
 <div align="center">
 
-# Hi, I'm Shahd Hossam
+<a href="https://www.linkedin.com/in/shahdhossam9/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=2800&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&height=52&lines=Hi%2C+I+am+Shahd+Hossam!;AI+%26+Data+Science+Engineer;Software+QA+%26+Automation+Engineer" alt="Typing SVG — Shahd Hossam" />
+</a>
 
-### AI & Data Science Engineer (RAG, LLM Agents, NLP) | Software QA & Test Automation Engineer (Playwright)
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shahd%20Hossam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahdhossam9/)
-[![GitHub](https://img.shields.io/badge/GitHub-ShahdHossam9-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShahdHossam9)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=16&duration=3400&pause=1400&color=2DD4BF&center=true&vCenter=true&width=760&height=34&lines=I+build+Hybrid+RAG+systems%2C+multi-agent+guardrails+%26+E2E+QA+suites.;Production+AI+(RAG+%2B+BM25)+%7C+NLP+Research+%7C+Playwright+Automation." alt="Typing SVG — Bio" />
 
-El Mansoura, Egypt · B.Sc. Computer & Information Sciences (FCIS), Mansoura University (2021–2025) · Pre-Master AI & NLP Researcher
+<br/><br/>
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahdhossam9/)
+[![Discover Islam AI](https://img.shields.io/badge/LIVE_AI_SYSTEM-10B981?style=for-the-badge&logo=fastapi&logoColor=white)](https://discoverislamway.com)
+[![QA Portfolio](https://img.shields.io/badge/QA_PORTFOLIO-6366F1?style=for-the-badge&logo=playwright&logoColor=white)](https://github.com/ShahdHossam9/qa-manual-testing-portfolio)
+
+<sub>El Mansoura, Egypt · B.Sc. Computer & Information Sciences (FCIS), Mansoura University (2021–2025) · Pre-Master AI & NLP Researcher</sub>
 
 </div>
 
 ---
 
-## About Me
+## 🔥 What I Build
 
-I bridge **Generative AI / NLP Engineering** and **Software Quality Assurance**:
-
-- **AI & Data Science Engineering:** Building Retrieval-Augmented Generation (RAG) backends, bilingual Arabic/English conversational agents, multi-agent workflows, Speech-to-Text benchmarking pipelines, and supervised NLP models.
-- **Software QA & Test Automation:** Writing end-to-end Playwright + TypeScript test suites alongside structured manual QA audits (functional flows, i18n/RTL checks, SEO/accessibility, and security headers) across live web applications and ERP platforms.
-
----
-
-## Tech Stack
-
-- **AI, NLP & Data Science:** Python, FastAPI, Hybrid RAG (Vector + BM25 / RRF), Multi-Agent & Multi-LLM-as-Judge Systems, Fail-Closed Guardrails, CrewAI, Langfuse, Classic ML & Deep Learning, Computer Vision, NLP & Feature Engineering, NumPy, Streamlit, Speech-to-Text (`Whisper`, `Groq`, `Deepgram`, `AssemblyAI`, `faster-whisper`)
-- **QA & Test Automation:** Playwright, TypeScript, Manual QA & Bug Reporting, E2E Functional / Performance / Security Audits, Cross-browser & RTL/i18n Testing, SEO & Accessibility Checks
-- **Systems, Security & Dev:** Linux (Red Hat System Admin I), Computer Networks, Network Security & Ethical Hacking Fundamentals, Git, HTML/CSS, Flutter UI/Auth QA
+- 🤖 **Production Hybrid RAG Systems** combining Semantic Vector Search + Arabic-normalized BM25 & RRF fusion
+- 🛡️ **Multi-Agent & Multi-LLM-as-Judge Pipelines** with deterministic citation checks & fail-closed guardrails
+- ⚖️ **Domain AI Assistants** for Legal Tech ([wakeel-ai](https://github.com/ShahdHossam9/wakeel-ai)), Bilingual E-Commerce ([styli-ai-ecommerce](https://github.com/ShahdHossam9/styli-ai-ecommerce)), and Live Islamic Knowledge ([Discover Islam](https://discoverislamway.com))
+- 🎙️ **Speech-to-Text & Video Automation** benchmarks and multilingual narration workflows (`OpenAI Whisper`, `Groq`, `AssemblyAI`, `faster-whisper`)
+- 🧪 **End-to-End QA Automation & Audits** ([playwright-qa-suite](https://github.com/ShahdHossam9/playwright-qa-suite) & [qa-manual-testing-portfolio](https://github.com/ShahdHossam9/qa-manual-testing-portfolio) across 10 platforms)
+- 📊 **Pre-Master NLP & Machine Learning Research** with supervised classification, feature engineering & ROC/F1 evaluations
 
 ---
 
-## Featured Projects
+<div align="center">
 
-### Production AI System (Live Deployment · Private Codebase)
+### 💻 Languages
 
-#### Discover Islam — AI Hybrid RAG, Multi-Agent & Guardrails Engine
+<img src="https://skillicons.dev/icons?i=python,ts,js,dart,html,css" alt="Languages" />
 
-[![Web](https://img.shields.io/badge/Live%20Web-discoverislamway.com-0A66C2?style=flat-square)](https://discoverislamway.com)
-[![Google Play](https://img.shields.io/badge/Android-Google%20Play-34A853?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.app.islamicappp)
-[![App Store](https://img.shields.io/badge/iOS-App%20Store-000000?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/us/app/islam-app/id6844071323)
-[![Case Study](https://img.shields.io/badge/Read-Architecture%20Case%20Study-6E40C9?style=flat-square)](./case-studies/discover-islam.md)
+<sub>Python · TypeScript · JavaScript · SQL · Dart · HTML5 · CSS3 · CLIPS</sub>
 
-Served as **AI Engineer** building and shipping the production AI backend powering the Discover Islam platform across Web, Android, and iOS *(source repository is private; public overview in [case-studies/discover-islam.md](./case-studies/discover-islam.md))*:
+<br/><br/>
+
+### 🧠 AI / ML, NLP & Data Science
+
+<img src="https://skillicons.dev/icons?i=sklearn,streamlit" alt="AI ML Libraries" />
+
+<br/>
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib_%26_Seaborn-11557C?style=for-the-badge)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-0EA5E9?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-6366F1?style=for-the-badge)
+![Arabic NLP](https://img.shields.io/badge/Arabic_%26_English_NLP-10B981?style=for-the-badge)
+![STT](https://img.shields.io/badge/Speech--to--Text_(Whisper%20%2F%20faster--whisper)-334155?style=for-the-badge)
+
+<sub>Scikit-learn · Pandas · NumPy · Matplotlib · Seaborn · TF-IDF · NLP · Computer Vision · Deep Learning · Speech-to-Text</sub>
+
+<br/><br/>
+
+### 🤖 AI Orchestration, RAG & LLMs
+
+![Hybrid RAG](https://img.shields.io/badge/Hybrid_RAG_(Vector_%2B_BM25_%2F_RRF)-0F766E?style=for-the-badge)
+![CrewAI](https://img.shields.io/badge/CrewAI-EA580C?style=for-the-badge)
+![Multi-LLM-as-Judge](https://img.shields.io/badge/Multi--LLM--as--Judge-7C3AED?style=for-the-badge)
+![Fail-Closed Guardrails](https://img.shields.io/badge/Fail--Closed_Guardrails-DC2626?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+
+<sub>Hybrid RAG · RRF & Weighted Fusion · CrewAI · Multi-Agent Routing · Multi-LLM-as-Judge · Fail-Closed Guardrails</sub>
+
+<br/><br/>
+
+### 📊 Observability & Evaluation
+
+![Langfuse](https://img.shields.io/badge/Langfuse-111827?style=for-the-badge)
+![E2E Eval](https://img.shields.io/badge/Multi--Judge_E2E_Eval-2563EB?style=for-the-badge)
+![Metrics](https://img.shields.io/badge/ROC--AUC_%2F_F1_%2F_Confusion_Matrix-059669?style=for-the-badge)
+
+<sub>Langfuse Tracing · Multi-Judge Evaluation Suites · Precision / Recall / F1 / ROC-AUC</sub>
+
+<br/><br/>
+
+### 🧪 QA & Test Automation
+
+<img src="https://skillicons.dev/icons?i=playwright" alt="Playwright" />
+
+<br/>
+
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Security QA](https://img.shields.io/badge/Functional_%2F_Performance_%2F_Security_QA-0F172A?style=for-the-badge)
+![i18n RTL QA](https://img.shields.io/badge/i18n_%2F_RTL_%26_A11y_Audits-0284C7?style=for-the-badge)
+
+<sub>Playwright (TypeScript) · Pytest · Manual Test Cases & Bug Reports · SEO / Accessibility / Security Header Audits</sub>
+
+<br/><br/>
+
+### ⚡ Backend & App Frameworks
+
+<img src="https://skillicons.dev/icons?i=fastapi,streamlit,flutter" alt="Backend and App Frameworks" />
+
+<sub>FastAPI · Uvicorn · Streamlit · SQLAlchemy · Pydantic · PyJWT · Flutter</sub>
+
+<br/><br/>
+
+### 🗄️ Databases & Vector Stores
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase" alt="Databases" />
+
+<sub>PostgreSQL · pgvector · SQLite · MySQL · Dense Vector Embeddings · Firebase</sub>
+
+<br/><br/>
+
+### ⚙️ DevOps, Systems & Tools
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode" alt="DevOps and Tools" />
+
+<sub>Docker · Git · GitHub · Linux (Red Hat Admin I) · Network Security Fundamentals · REST APIs</sub>
+
+</div>
+
+---
+
+## 🚀 Production AI System (Live Deployment · Private Codebase)
+
+### Discover Islam — AI Hybrid RAG, Multi-Agent & Guardrails Engine
+
+[![Web](https://img.shields.io/badge/Live%20Web-discoverislamway.com-0A66C2?style=for-the-badge)](https://discoverislamway.com)
+[![Google Play](https://img.shields.io/badge/Android-Google%20Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.app.islamicappp)
+[![App Store](https://img.shields.io/badge/iOS-App%20Store-000000?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/islam-app/id6844071323)
+[![Case Study](https://img.shields.io/badge/Read-Architecture%20Case%20Study-6E40C9?style=for-the-badge)](./case-studies/discover-islam.md)
+
+Served as **AI Engineer** building and shipping the production AI backend powering the Discover Islam platform across Web, Android, and iOS *(source repository is private; public architecture overview in [case-studies/discover-islam.md](./case-studies/discover-islam.md))*:
 
 - **Hybrid RAG & Fail-Closed Grounding (`Python`, `FastAPI`):** Built Vector + Arabic-normalized BM25 retrieval with RRF / weighted consensus fusion, scholar-vetted `approved_qa` fast-path matching, `[S1]` citation verification, and post-generation grounding checks with human-preacher handoff.
 - **Multi-Agent Routing & Multi-LLM-as-Judge Guardrails:** Built `QuestionRouterAgent`, `quran_agent` + local **114-surah Al-Muyassar Tafsir** store, `hadith_agent`, read-only `ApprovedQADatabaseTool`, deterministic `MultiOpinionGuard`, and fail-closed Multi-LLM-as-Judge safety verification.
 - **5-Language AI & Observability:** Implemented full 5-language support (`Arabic`, `English`, `French`, `Hindi`, `Chinese`), language-consistency guards, E2E multi-judge JSON evaluation suites, and **Langfuse** observability.
 - **Meetings, Speech-to-Text & Video AI:** Built Speech-to-Text meeting summarization endpoints, Google Meet booking integration with Laravel scholar handoff, and automated 3-language (`AR` / `EN` / `FR`) RTL narrated educational video generation.
 
-### AI, RAG, Agents & NLP (Open-Source Repositories)
+---
+
+## 📁 Featured Open-Source Repositories
+
+### 🧠 AI, RAG, Agents & NLP
 
 | Repository | Description | Key Focus |
 | :--- | :--- | :--- |
-| [wakeel-ai](https://github.com/ShahdHossam9/wakeel-ai) | Arabic Legal AI Assistant featuring citation verification, legal document analysis/drafting, and case summarization. | FastAPI, RAG, Citation Verification, Arabic NLP |
-| [styli-ai-ecommerce](https://github.com/ShahdHossam9/styli-ai-ecommerce) | Bilingual (Egyptian Arabic / English) e-commerce recommendation chatbot and outfit builder powered by Hybrid SQL + Vector RAG. | Hybrid RAG, SQL + Vector Search, Bilingual Chat |
+| [wakeel-ai](https://github.com/ShahdHossam9/wakeel-ai) | Arabic Legal AI Assistant featuring citation verification, legal document analysis/drafting, and case summarization. | FastAPI, PostgreSQL/pgvector, RAG, Citation Verification |
+| [styli-ai-ecommerce](https://github.com/ShahdHossam9/styli-ai-ecommerce) | Bilingual (Egyptian Arabic / English) e-commerce recommendation chatbot and outfit builder powered by Hybrid SQL + Vector RAG. | Hybrid RAG, SQLite + Vector Search, Bilingual Chat |
 | [stt-compare](https://github.com/ShahdHossam9/stt-compare) | Speech-to-Text benchmark application comparing OpenAI (Whisper / GPT-4o Transcribe), Groq, Deepgram, AssemblyAI, and local `faster-whisper`. | Streamlit, Speech-to-Text, Benchmarking |
-| [product-reviews-sentiment-analysis](https://github.com/ShahdHossam9/product-reviews-sentiment-analysis) | Pre-Master ML/NLP sentiment analysis research with feature engineering and ROC / F1 / confusion-matrix evaluations. | NLP, Feature Engineering, Model Evaluation |
+| [product-reviews-sentiment-analysis](https://github.com/ShahdHossam9/product-reviews-sentiment-analysis) | Pre-Master ML/NLP sentiment analysis research with TF-IDF feature engineering and ROC / F1 / confusion-matrix evaluations. | Scikit-learn, NLP, Model Evaluation |
 | [crewai-learning-tasks](https://github.com/ShahdHossam9/crewai-learning-tasks) | Multi-agent workflows and custom tools (PDF search, Groq search) built with CrewAI. | CrewAI, Multi-Agent Systems, Tool Calling |
-| [agent_whatsbots](https://github.com/ShahdHossam9/agent_whatsbots) | Conversational WhatsApp AI sales and customer-support bot agent. | AI Agents, Messaging Automation |
-| [Knowledge-base-task](https://github.com/ShahdHossam9/Knowledge-base-task) | Structured knowledge-base implementation task. | Knowledge Management, AI Foundations |
+| [agent_whatsbots](https://github.com/ShahdHossam9/agent_whatsbots) | Conversational WhatsApp AI sales and customer-support bot agent. | FastAPI, OpenAI, SQLAlchemy, MySQL |
+| [Knowledge-base-task](https://github.com/ShahdHossam9/Knowledge-base-task) | Rule-based knowledge representation tasks implemented in CLIPS. | CLIPS, Knowledge Representation |
 
-### Software QA & Test Automation
+### 🧪 Software QA & Test Automation
 
 | Repository | Description | Key Focus |
 | :--- | :--- | :--- |
 | [playwright-qa-suite](https://github.com/ShahdHossam9/playwright-qa-suite) | Automated End-to-End functional, performance, and security test suite. | Playwright, TypeScript, E2E Automation |
 | [qa-manual-testing-portfolio](https://github.com/ShahdHossam9/qa-manual-testing-portfolio) | Structured manual QA reports, test cases, bug reports, i18n/RTL reviews, SEO/accessibility checks, and security header audits across **10 platforms** (Moga AI, Wfrley, Growth Wave, PRIMO IPTV, Shgarde, Serv5 Hub, Saleszawy, Pizza Plaza, Barka Global / Tolba ERP, Wekala ERP). | Manual QA, Bug Reports, Security & i18n Audits |
 
-### Software Engineering & Web
+### 💻 Software Engineering & Mobile/Web
 
 | Repository | Description | Key Focus |
 | :--- | :--- | :--- |
 | [branch-management-prototype](https://github.com/ShahdHossam9/branch-management-prototype) | Multi-branch inventory and invoicing domain prototype with unit tests. | Python, Domain Modeling, Unit Testing |
 | [serv5-hub-app](https://github.com/ShahdHossam9/serv5-hub-app) | Flutter application with architecture documentation and UI/Auth QA audits (detailed QA reports linked in [qa-manual-testing-portfolio](https://github.com/ShahdHossam9/qa-manual-testing-portfolio)). | Flutter, Architecture, UI/Auth QA |
-| [Osama-and-Hana-Invitation](https://github.com/ShahdHossam9/Osama-and-Hana-Invitation) | Responsive event invitation web page built with HTML, CSS, and media assets. | HTML, CSS, Frontend |
+| [Osama-and-Hana-Invitation](https://github.com/ShahdHossam9/Osama-and-Hana-Invitation) | Responsive event invitation web page built with HTML, CSS, and media assets. | HTML5, CSS3, Frontend |
 
 ---
 
-## Certifications & Training
+## 🎓 Certifications & Training
 
 Verified certificates stored in [`./certificates`](./certificates):
 
