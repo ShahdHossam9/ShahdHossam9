@@ -8,7 +8,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=16&duration=3400&pause=1400&color=2DD4BF&center=true&vCenter=true&width=760&height=34&lines=I+build+Hybrid+RAG+systems%2C+multi-agent+guardrails+%26+E2E+QA+suites.;Production+AI+(RAG+%2B+BM25)+%7C+NLP+Research+%7C+Playwright+Automation." alt="Typing SVG — Bio" />
 
-<br/><br/>
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahdhossam9/)
 [![Discover Islam AI](https://img.shields.io/badge/LIVE_AI_SYSTEM-10B981?style=for-the-badge&logo=fastapi&logoColor=white)](https://discoverislamway.com)
@@ -43,9 +43,9 @@
 
 ### 🧠 AI / ML, NLP & Data Science
 
-<img src="https://skillicons.dev/icons?i=sklearn,streamlit" alt="AI ML Libraries" />
+<img src="https://skillicons.dev/icons?i=sklearn" alt="Scikit-learn" />
 
-<br/>
+<br/><br/>
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -86,11 +86,7 @@
 
 ### 🧪 QA & Test Automation
 
-<img src="https://skillicons.dev/icons?i=playwright" alt="Playwright" />
-
-<br/>
-
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=testinglibrary&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Security QA](https://img.shields.io/badge/Functional_%2F_Performance_%2F_Security_QA-0F172A?style=for-the-badge)
 ![i18n RTL QA](https://img.shields.io/badge/i18n_%2F_RTL_%26_A11y_Audits-0284C7?style=for-the-badge)
@@ -101,7 +97,14 @@
 
 ### ⚡ Backend & App Frameworks
 
-<img src="https://skillicons.dev/icons?i=fastapi,streamlit,flutter" alt="Backend and App Frameworks" />
+<img src="https://skillicons.dev/icons?i=fastapi,flutter" alt="Backend and App Frameworks" />
+
+<br/><br/>
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![Uvicorn](https://img.shields.io/badge/Uvicorn-499848?style=for-the-badge)
 
 <sub>FastAPI · Uvicorn · Streamlit · SQLAlchemy · Pydantic · PyJWT · Flutter</sub>
 
