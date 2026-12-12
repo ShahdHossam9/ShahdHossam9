@@ -24,7 +24,7 @@ I bridge **Generative AI / NLP Engineering** and **Software Quality Assurance**:
 
 ## Tech Stack
 
-- **AI, NLP & Data Science:** Python, FastAPI, CrewAI, Hybrid SQL + Vector RAG, Classic ML & Deep Learning, Computer Vision, NLP & Feature Engineering, NumPy, Streamlit, Speech-to-Text (`Whisper`, `Groq`, `Deepgram`, `AssemblyAI`, `faster-whisper`)
+- **AI, NLP & Data Science:** Python, FastAPI, Hybrid RAG (Vector + BM25 / RRF), Multi-Agent & Multi-LLM-as-Judge Systems, Fail-Closed Guardrails, CrewAI, Langfuse, Classic ML & Deep Learning, Computer Vision, NLP & Feature Engineering, NumPy, Streamlit, Speech-to-Text (`Whisper`, `Groq`, `Deepgram`, `AssemblyAI`, `faster-whisper`)
 - **QA & Test Automation:** Playwright, TypeScript, Manual QA & Bug Reporting, E2E Functional / Performance / Security Audits, Cross-browser & RTL/i18n Testing, SEO & Accessibility Checks
 - **Systems, Security & Dev:** Linux (Red Hat System Admin I), Computer Networks, Network Security & Ethical Hacking Fundamentals, Git, HTML/CSS, Flutter UI/Auth QA
 
@@ -32,7 +32,23 @@ I bridge **Generative AI / NLP Engineering** and **Software Quality Assurance**:
 
 ## Featured Projects
 
-### AI, RAG, Agents & NLP
+### Production AI System (Live Deployment · Private Codebase)
+
+#### Discover Islam — AI Hybrid RAG, Multi-Agent & Guardrails Engine
+
+[![Web](https://img.shields.io/badge/Live%20Web-discoverislamway.com-0A66C2?style=flat-square)](https://discoverislamway.com)
+[![Google Play](https://img.shields.io/badge/Android-Google%20Play-34A853?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.app.islamicappp)
+[![App Store](https://img.shields.io/badge/iOS-App%20Store-000000?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/us/app/islam-app/id6844071323)
+[![Case Study](https://img.shields.io/badge/Read-Architecture%20Case%20Study-6E40C9?style=flat-square)](./case-studies/discover-islam.md)
+
+Served as **AI Engineer** building and shipping the production AI backend powering the Discover Islam platform across Web, Android, and iOS *(source repository is private; public overview in [case-studies/discover-islam.md](./case-studies/discover-islam.md))*:
+
+- **Hybrid RAG & Fail-Closed Grounding (`Python`, `FastAPI`):** Built Vector + Arabic-normalized BM25 retrieval with RRF / weighted consensus fusion, scholar-vetted `approved_qa` fast-path matching, `[S1]` citation verification, and post-generation grounding checks with human-preacher handoff.
+- **Multi-Agent Routing & Multi-LLM-as-Judge Guardrails:** Built `QuestionRouterAgent`, `quran_agent` + local **114-surah Al-Muyassar Tafsir** store, `hadith_agent`, read-only `ApprovedQADatabaseTool`, deterministic `MultiOpinionGuard`, and fail-closed Multi-LLM-as-Judge safety verification.
+- **5-Language AI & Observability:** Implemented full 5-language support (`Arabic`, `English`, `French`, `Hindi`, `Chinese`), language-consistency guards, E2E multi-judge JSON evaluation suites, and **Langfuse** observability.
+- **Meetings, Speech-to-Text & Video AI:** Built Speech-to-Text meeting summarization endpoints, Google Meet booking integration with Laravel scholar handoff, and automated 3-language (`AR` / `EN` / `FR`) RTL narrated educational video generation.
+
+### AI, RAG, Agents & NLP (Open-Source Repositories)
 
 | Repository | Description | Key Focus |
 | :--- | :--- | :--- |
