@@ -4,7 +4,7 @@
 
 ### AI & Data Science Engineer (RAG, LLM Agents, NLP) | Software QA & Test Automation Engineer (Playwright)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shahd%20Hossam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahd-hossam-23b971273/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shahd%20Hossam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahdhossam9/)
 [![GitHub](https://img.shields.io/badge/GitHub-ShahdHossam9-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShahdHossam9)
 
 El Mansoura, Egypt · B.Sc. Computer & Information Sciences (FCIS), Mansoura University (2021–2025) · Pre-Master AI & NLP Researcher
