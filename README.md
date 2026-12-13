@@ -14,7 +14,7 @@
 [![Discover Islam AI](https://img.shields.io/badge/LIVE_AI_SYSTEM-10B981?style=for-the-badge&logo=fastapi&logoColor=white)](https://discoverislamway.com)
 [![QA Portfolio](https://img.shields.io/badge/QA_PORTFOLIO-6366F1?style=for-the-badge&logo=playwright&logoColor=white)](https://github.com/ShahdHossam9/qa-manual-testing-portfolio)
 
-<sub>El Mansoura, Egypt · B.Sc. Computer & Information Sciences (FCIS), Mansoura University (2021–2025) · Pre-Master AI & NLP Researcher</sub>
+<sub>El Mansoura, Egypt · B.Sc. Computer & Information Sciences (FCIS), Mansoura University (2021–2025, Grad Project: A+) · Pre-Master AI & NLP Researcher</sub>
 
 </div>
 
@@ -35,9 +35,9 @@
 
 ### 💻 Languages
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,dart,html,css" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,cs,dart,html,css" alt="Languages" />
 
-<sub>Python · TypeScript · JavaScript · SQL · Dart · HTML5 · CSS3 · CLIPS</sub>
+<sub>Python · TypeScript · JavaScript · C# · SQL · Dart · HTML5 · CSS3 · CLIPS</sub>
 
 <br/><br/>
 
@@ -95,9 +95,9 @@
 
 <br/><br/>
 
-### ⚡ Backend & App Frameworks
+### ⚡ Backend, Mobile & 3D Frameworks
 
-<img src="https://skillicons.dev/icons?i=fastapi,flutter" alt="Backend and App Frameworks" />
+<img src="https://skillicons.dev/icons?i=fastapi,flutter,unity" alt="Backend, Mobile and 3D Frameworks" />
 
 <br/><br/>
 
@@ -106,7 +106,7 @@
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 ![Uvicorn](https://img.shields.io/badge/Uvicorn-499848?style=for-the-badge)
 
-<sub>FastAPI · Uvicorn · Streamlit · SQLAlchemy · Pydantic · PyJWT · Flutter</sub>
+<sub>FastAPI · Uvicorn · Streamlit · SQLAlchemy · Pydantic · PyJWT · Flutter · Unity 3D</sub>
 
 <br/><br/>
 
@@ -165,12 +165,13 @@ Served as **AI Engineer** building and shipping the production AI backend poweri
 | Repository | Description | Key Focus |
 | :--- | :--- | :--- |
 | [playwright-qa-suite](https://github.com/ShahdHossam9/playwright-qa-suite) | Automated End-to-End functional, performance, and security test suite. | Playwright, TypeScript, E2E Automation |
-| [qa-manual-testing-portfolio](https://github.com/ShahdHossam9/qa-manual-testing-portfolio) | Structured manual QA reports, test cases, bug reports, i18n/RTL reviews, SEO/accessibility checks, and security header audits across **10 platforms** (Moga AI, Wfrley, Growth Wave, PRIMO IPTV, Shgarde, Serv5 Hub, Saleszawy, Pizza Plaza, Barka Global / Tolba ERP, Wekala ERP). | Manual QA, Bug Reports, Security & i18n Audits |
+| [qa-manual-testing-portfolio](https://github.com/ShahdHossam9/qa-manual-testing-portfolio) | Structured manual & technical QA reports, test cases, bug reports, Newman API checks, PHPUnit/CI-CD & DB isolation audits, i18n/RTL, Lighthouse/SEO/a11y, and security header audits across **10 platforms** (Moga AI, Wfrley, Growth Wave, PRIMO IPTV, Shgarde, Serv5 Hub & Web, Saleszawy, Pizza Plaza, Barka Global / Tolba ERP, Wekala ERP). | Manual QA, API / DB / CI-CD & Security Audits |
 
-### 💻 Software Engineering & Mobile/Web
+### 💻 Software Engineering, 3D & Mobile/Web
 
 | Repository | Description | Key Focus |
 | :--- | :--- | :--- |
+| [MindscapeAPP](https://github.com/ShahdHossam9/MindscapeAPP) | **Graduation Project (Grade: A+)** — AI-Based Diagnostics & VR Therapy for Mental Health Care: developed interactive 3D clinic scenes, UI, object interactions, and scene navigation in Unity & C# (team AI module in [Mindscape-ChatBot](https://github.com/Mindscape-Team/Mindscape-ChatBot)). | Unity 3D, C#, VR Therapy App |
 | [branch-management-prototype](https://github.com/ShahdHossam9/branch-management-prototype) | Multi-branch inventory and invoicing domain prototype with unit tests. | Python, Domain Modeling, Unit Testing |
 | [serv5-hub-app](https://github.com/ShahdHossam9/serv5-hub-app) | Flutter application with architecture documentation and UI/Auth QA audits (detailed QA reports linked in [qa-manual-testing-portfolio](https://github.com/ShahdHossam9/qa-manual-testing-portfolio)). | Flutter, Architecture, UI/Auth QA |
 | [Osama-and-Hana-Invitation](https://github.com/ShahdHossam9/Osama-and-Hana-Invitation) | Responsive event invitation web page built with HTML, CSS, and media assets. | HTML5, CSS3, Frontend |
