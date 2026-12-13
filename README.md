@@ -176,6 +176,25 @@ Served as **AI Engineer** building and shipping the production AI backend poweri
 | [serv5-hub-app](https://github.com/ShahdHossam9/serv5-hub-app) | Flutter application with architecture documentation and UI/Auth QA audits (detailed QA reports linked in [qa-manual-testing-portfolio](https://github.com/ShahdHossam9/qa-manual-testing-portfolio)). | Flutter, Architecture, UI/Auth QA |
 | [Osama-and-Hana-Invitation](https://github.com/ShahdHossam9/Osama-and-Hana-Invitation) | Responsive event invitation web page built with HTML, CSS, and media assets. | HTML5, CSS3, Frontend |
 
+### 📊 Selected Academic & Practice Highlights (ML, NLP & EDA Summaries)
+
+| Project | Summary & Engineering Scope | Key Tools |
+| :--- | :--- | :--- |
+| **Fake News Detection Using SVM** | Built a supervised NLP classification model to classify news articles as reliable or unreliable using text preprocessing and TF-IDF vectorization. | Python, Scikit-learn, SVM, TF-IDF, NLP |
+| **Music Recommendation System** | Built a lyrics-based NLP recommender applying text preprocessing (tokenization & stemming), TF-IDF vectorization, and cosine similarity. | Python, NLP, TF-IDF, Cosine Similarity |
+| **Zomato Data Analysis** | Performed exploratory data analysis (EDA) on restaurant datasets to uncover customer behavior, demand patterns, peak dining times, and pricing insights. | Python, Pandas, NumPy, Matplotlib, Seaborn |
+
+---
+
+## 💼 Internships & Practical Training
+
+| Role | Organization | Period | Highlights |
+| :--- | :--- | :--- | :--- |
+| **Software Testing Intern** | SERV5 | Jul 2026 | Functional, negative/edge-case, regression, and UI/UX testing (`Overall Evaluation: Very Good`); audits in [qa-manual-testing-portfolio](https://github.com/ShahdHossam9/qa-manual-testing-portfolio/tree/main/serv5-hub) |
+| **Software Testing Intern** | Delta Soft | Oct 2025 – Feb 2026 | Functional test case execution, defect documentation, UI/usability checks, and regression verification |
+| **Data Science Intern** | ElectroRAI | Sep 2024 – Oct 2024 | Applied Python, Linux systems, computer vision, and machine learning concepts to robotics & visual data analysis |
+| **Computer Vision Intern** | ITI (Creativa Mansoura) | Jul 2024 – Sep 2024 | Intensive 150-hour Computer Vision & ML program ([Certificate](./certificates/01_ITI_Computer_Vision_150hrs.jpg)) |
+
 ---
 
 ## 🎓 Certifications & Training
