@@ -136,6 +136,7 @@
 [![Google Play](https://img.shields.io/badge/Android-Google%20Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.app.islamicappp)
 [![App Store](https://img.shields.io/badge/iOS-App%20Store-000000?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/islam-app/id6844071323)
 [![Case Study](https://img.shields.io/badge/Read-Architecture%20Case%20Study-6E40C9?style=for-the-badge)](./case-studies/discover-islam.md)
+[![Architecture Showcase](https://img.shields.io/badge/Repo-Architecture%20Showcase-0F766E?style=for-the-badge)](https://github.com/ShahdHossam9/discover-islam-ai-showcase)
 
 Served as **AI Engineer** building and shipping the production AI backend powering the Discover Islam platform across Web, Android, and iOS *(source repository is private; public architecture overview in [case-studies/discover-islam.md](./case-studies/discover-islam.md))*:
 
@@ -172,6 +173,7 @@ Served as **AI Engineer** building and shipping the production AI backend poweri
 
 | Repository | Description | Key Focus |
 | :--- | :--- | :--- |
+| [serv5-restaurant-showcase](https://github.com/ShahdHossam9/serv5-restaurant-showcase) | Multi-tenant restaurant storefront, POS/KDS, and management platform architecture showcase & security/QA contributions *(production source repo is private)*. | Laravel 12, Inertia.js v2, Vue 3, Pinia, Sanctum |
 | [MindscapeAPP](https://github.com/ShahdHossam9/MindscapeAPP) | **Graduation Project (Grade: A+)** — AI-Based Diagnostics & VR Therapy for Mental Health Care: developed interactive 3D clinic scenes, UI, object interactions, and scene navigation in Unity & C# (team AI module in [Mindscape-ChatBot](https://github.com/Mindscape-Team/Mindscape-ChatBot)). | Unity 3D, C#, VR Therapy App |
 | [branch-management-prototype](https://github.com/ShahdHossam9/branch-management-prototype) | Multi-branch inventory and invoicing domain prototype with unit tests. | Python, Domain Modeling, Unit Testing |
 | [serv5-hub-app](https://github.com/ShahdHossam9/serv5-hub-app) | Flutter application with architecture documentation and UI/Auth QA audits (detailed QA reports linked in [qa-manual-testing-portfolio](https://github.com/ShahdHossam9/qa-manual-testing-portfolio)). | Flutter, Architecture, UI/Auth QA |
