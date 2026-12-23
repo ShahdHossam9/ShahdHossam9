@@ -154,10 +154,11 @@ Served as **AI Engineer** building and shipping the production AI backend poweri
 | :--- | :--- | :--- |
 | [wakeel-ai](https://github.com/ShahdHossam9/wakeel-ai) | Arabic Legal AI Assistant featuring citation verification, legal document analysis/drafting, and case summarization. | FastAPI, PostgreSQL/pgvector, RAG, Citation Verification |
 | [styli-ai-ecommerce](https://github.com/ShahdHossam9/styli-ai-ecommerce) | Bilingual (Egyptian Arabic / English) e-commerce recommendation chatbot and outfit builder powered by Hybrid SQL + Vector RAG. | Hybrid RAG, SQLite + Vector Search, Bilingual Chat |
+| [mashi_agent_whatsbots](https://github.com/ShahdHossam9/mashi_agent_whatsbots) | Conversational WhatsApp AI customer service API for Mashi Real Estate Marketing (Riyadh) with Arabic slot extraction, live MySQL cache, and dual DeepSeek/OpenAI tool calling. | FastAPI, OpenAI/DeepSeek, SQLAlchemy, MySQL |
 | [stt-compare](https://github.com/ShahdHossam9/stt-compare) | Speech-to-Text benchmark application comparing OpenAI (Whisper / GPT-4o Transcribe), Groq, Deepgram, AssemblyAI, and local `faster-whisper`. | Streamlit, Speech-to-Text, Benchmarking |
 | [product-reviews-sentiment-analysis](https://github.com/ShahdHossam9/product-reviews-sentiment-analysis) | Pre-Master ML/NLP sentiment analysis research with TF-IDF feature engineering and ROC / F1 / confusion-matrix evaluations. | Scikit-learn, NLP, Model Evaluation |
-| [crewai-learning-tasks](https://github.com/ShahdHossam9/crewai-learning-tasks) | Multi-agent workflows and custom tools (PDF search, Groq search) built with CrewAI. | CrewAI, Multi-Agent Systems, Tool Calling |
 | [agent_whatsbots](https://github.com/ShahdHossam9/agent_whatsbots) | Conversational WhatsApp AI sales and customer-support bot agent. | FastAPI, OpenAI, SQLAlchemy, MySQL |
+| [crewai-learning-tasks](https://github.com/ShahdHossam9/crewai-learning-tasks) | Multi-agent workflows and custom tools (PDF search, Groq search) built with CrewAI. | CrewAI, Multi-Agent Systems, Tool Calling |
 | [Knowledge-base-task](https://github.com/ShahdHossam9/Knowledge-base-task) | Rule-based knowledge representation tasks implemented in CLIPS. | CLIPS, Knowledge Representation |
 
 ### 🧪 Software QA & Test Automation
