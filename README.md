@@ -37,7 +37,7 @@
 
 <img src="https://skillicons.dev/icons?i=python,ts,js,cs,dart,html,css" alt="Languages" />
 
-<sub>Python · TypeScript · JavaScript · C# · SQL · Dart · HTML5 · CSS3 · CLIPS</sub>
+<sub>Python · TypeScript · JavaScript · C# · SQL · Dart · HTML5 · CSS3</sub>
 
 <br/><br/>
 
@@ -158,9 +158,7 @@ Served as **AI Engineer** building and shipping the production AI backend poweri
 | [mashi_agent_whatsbots](https://github.com/ShahdHossam9/mashi_agent_whatsbots) | Conversational WhatsApp AI customer service API for Mashi Real Estate Marketing (Riyadh) with Arabic slot extraction, live MySQL cache, and dual DeepSeek/OpenAI tool calling. | FastAPI, OpenAI/DeepSeek, SQLAlchemy, MySQL |
 | [stt-compare](https://github.com/ShahdHossam9/stt-compare) | Speech-to-Text benchmark application comparing OpenAI (Whisper / GPT-4o Transcribe), Groq, Deepgram, AssemblyAI, and local `faster-whisper`. | Streamlit, Speech-to-Text, Benchmarking |
 | [product-reviews-sentiment-analysis](https://github.com/ShahdHossam9/product-reviews-sentiment-analysis) | Pre-Master ML/NLP sentiment analysis research with TF-IDF feature engineering and ROC / F1 / confusion-matrix evaluations. | Scikit-learn, NLP, Model Evaluation |
-| [agent_whatsbots](https://github.com/ShahdHossam9/agent_whatsbots) | Conversational WhatsApp AI sales and customer-support bot agent. | FastAPI, OpenAI, SQLAlchemy, MySQL |
 | [crewai-learning-tasks](https://github.com/ShahdHossam9/crewai-learning-tasks) | Multi-agent workflows and custom tools (PDF search, Groq search) built with CrewAI. | CrewAI, Multi-Agent Systems, Tool Calling |
-| [Knowledge-base-task](https://github.com/ShahdHossam9/Knowledge-base-task) | Rule-based knowledge representation tasks implemented in CLIPS. | CLIPS, Knowledge Representation |
 
 ### 🧪 Software QA & Test Automation
 
@@ -177,7 +175,6 @@ Served as **AI Engineer** building and shipping the production AI backend poweri
 | [MindscapeAPP](https://github.com/ShahdHossam9/MindscapeAPP) | **Graduation Project (Grade: A+)** — AI-Based Diagnostics & VR Therapy for Mental Health Care: developed interactive 3D clinic scenes, UI, object interactions, and scene navigation in Unity & C# (team AI module in [Mindscape-ChatBot](https://github.com/Mindscape-Team/Mindscape-ChatBot)). | Unity 3D, C#, VR Therapy App |
 | [branch-management-prototype](https://github.com/ShahdHossam9/branch-management-prototype) | Multi-branch inventory and invoicing domain prototype with unit tests. | Python, Domain Modeling, Unit Testing |
 | [serv5-hub-app](https://github.com/ShahdHossam9/serv5-hub-app) | Flutter application with architecture documentation and UI/Auth QA audits (detailed QA reports linked in [qa-manual-testing-portfolio](https://github.com/ShahdHossam9/qa-manual-testing-portfolio)). | Flutter, Architecture, UI/Auth QA |
-| [Osama-and-Hana-Invitation](https://github.com/ShahdHossam9/Osama-and-Hana-Invitation) | Responsive event invitation web page built with HTML, CSS, and media assets. | HTML5, CSS3, Frontend |
 
 ### 📊 Selected Academic & Practice Highlights (ML, NLP & EDA Summaries)
 
@@ -202,14 +199,14 @@ Served as **AI Engineer** building and shipping the production AI backend poweri
 
 | Role | Organization | Period | Highlights |
 | :--- | :--- | :--- | :--- |
-| **Data Science Intern** | ElectroRAI | Sep 2024 – Oct 2024 | Applied Python, Linux systems, computer vision, and machine learning concepts to robotics & visual data analysis |
+| **Data Science Intern** | ElectroRAI | Sep 2024 – Oct 2024 | Applied Python, Linux systems, computer vision, and machine learning concepts to robotics & visual data analysis ([CV](./certificates/11_ElectroRAI_Intro_to_Computer_Vision.jpg), [Robotics](./certificates/12_ElectroRAI_Intro_to_Robotics.jpg), [Python](./certificates/13_ElectroRAI_Intro_to_Python.jpg), [Linux](./certificates/14_ElectroRAI_Intro_to_Linux.jpg)) |
 | **Computer Vision Intern** | ITI (Creativa Mansoura) | Jul 2024 – Sep 2024 | Intensive 150-hour Computer Vision & ML program ([Certificate](./certificates/01_ITI_Computer_Vision_150hrs.jpg)) |
 
 ---
 
 ## 🎓 Certifications & Training
 
-Verified certificates stored in [`./certificates`](./certificates):
+15 verified certificates stored in [`./certificates`](./certificates):
 
 | # | Program / Course | Issuer | Date | Duration | Certificate |
 | :-: | :--- | :--- | :--- | :--- | :--- |
@@ -223,6 +220,11 @@ Verified certificates stored in [`./certificates`](./certificates):
 | 8 | **Red Hat System Administration I** | ITI Mahara-Tech | May 27, 2025 | 9h 11m | [View](./certificates/08_ITI_MaharaTech_Red_Hat_System_Admin_I.jpg) |
 | 9 | **Implementation of Computer Network Fundamentals** | ITI Mahara-Tech | May 27, 2025 | 2h | [View](./certificates/09_ITI_MaharaTech_Impl_Computer_Network_Fundamentals.jpg) |
 | 10 | **Computer Network Fundamentals** | ITI Mahara-Tech | May 27, 2025 | 1h | [View](./certificates/10_ITI_MaharaTech_Computer_Network_Fundamentals.jpg) |
+| 11 | **Introduction to Computer Vision** | ElectroRAI | Sep 18, 2024 | 2 Hours | [View](./certificates/11_ElectroRAI_Intro_to_Computer_Vision.jpg) |
+| 12 | **Introduction to Robotics: Basics & Applications** | ElectroRAI | Sep 20, 2024 | 3 Hours | [View](./certificates/12_ElectroRAI_Intro_to_Robotics.jpg) |
+| 13 | **Introduction to Python** | ElectroRAI | Sep 24, 2024 | 3 Hours | [View](./certificates/13_ElectroRAI_Intro_to_Python.jpg) |
+| 14 | **Introduction to Linux** | ElectroRAI | Oct 5, 2024 | 3 Hours | [View](./certificates/14_ElectroRAI_Intro_to_Linux.jpg) |
+| 15 | **MEGA Verse — Certificate of Appreciation** | MEGA Team MU | — | — | [View](./certificates/15_MEGA_Team_MU_MEGA_Verse_Appreciation.jpg) |
 
 <details>
 <summary>Preview Core AI & Computer Vision Certificates</summary>
