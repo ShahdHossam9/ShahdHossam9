@@ -14,7 +14,7 @@
 [![Discover Islam AI](https://img.shields.io/badge/LIVE_AI_SYSTEM-10B981?style=for-the-badge&logo=fastapi&logoColor=white)](https://discoverislamway.com)
 [![QA Portfolio](https://img.shields.io/badge/QA_PORTFOLIO-6366F1?style=for-the-badge&logo=playwright&logoColor=white)](https://github.com/ShahdHossam9/qa-manual-testing-portfolio)
 
-<sub>El Mansoura, Egypt · B.Sc. Computer & Information Sciences (FCIS), Mansoura University (2021–2025, Grad Project: A+) · Pre-Master AI & NLP Researcher</sub>
+<sub>El Mansoura, Egypt · B.Sc. Computer & Information Sciences (FCIS), Mansoura University (2021–2025, Grad Project: A+) · Pre-Master AI & NLP Researcher (2025–Present)</sub>
 
 </div>
 
@@ -168,12 +168,12 @@ Served as **AI Engineer** building and shipping the production AI backend poweri
 | :--- | :--- | :--- |
 | [playwright-qa-suite](https://github.com/ShahdHossam9/playwright-qa-suite) | Automated End-to-End functional, performance, and security test suite. | Playwright, TypeScript, E2E Automation |
 | [qa-manual-testing-portfolio](https://github.com/ShahdHossam9/qa-manual-testing-portfolio) | Structured manual & technical QA reports, test cases, bug reports, Newman API checks, PHPUnit/CI-CD & DB isolation audits, i18n/RTL, Lighthouse/SEO/a11y, and security header audits across **10 platforms** (Moga AI, Wfrley, Growth Wave, PRIMO IPTV, Shgarde, Serv5 Hub & Web, Saleszawy, Pizza Plaza, Barka Global / Tolba ERP, Wekala ERP). | Manual QA, API / DB / CI-CD & Security Audits |
+| [serv5-restaurant-showcase](https://github.com/ShahdHossam9/serv5-restaurant-showcase) | End-to-end QA & platform testing showcase for the multi-tenant restaurant storefront, POS/KDS, and admin platform *(production source repo is private)*. | End-to-End QA, Backend/Frontend, Auth/OTP & Multi-Tenant Testing |
 
 ### 💻 Software Engineering, 3D & Mobile/Web
 
 | Repository | Description | Key Focus |
 | :--- | :--- | :--- |
-| [serv5-restaurant-showcase](https://github.com/ShahdHossam9/serv5-restaurant-showcase) | Multi-tenant restaurant storefront, POS/KDS, and management platform architecture showcase & security/QA contributions *(production source repo is private)*. | Laravel 12, Inertia.js v2, Vue 3, Pinia, Sanctum |
 | [MindscapeAPP](https://github.com/ShahdHossam9/MindscapeAPP) | **Graduation Project (Grade: A+)** — AI-Based Diagnostics & VR Therapy for Mental Health Care: developed interactive 3D clinic scenes, UI, object interactions, and scene navigation in Unity & C# (team AI module in [Mindscape-ChatBot](https://github.com/Mindscape-Team/Mindscape-ChatBot)). | Unity 3D, C#, VR Therapy App |
 | [branch-management-prototype](https://github.com/ShahdHossam9/branch-management-prototype) | Multi-branch inventory and invoicing domain prototype with unit tests. | Python, Domain Modeling, Unit Testing |
 | [serv5-hub-app](https://github.com/ShahdHossam9/serv5-hub-app) | Flutter application with architecture documentation and UI/Auth QA audits (detailed QA reports linked in [qa-manual-testing-portfolio](https://github.com/ShahdHossam9/qa-manual-testing-portfolio)). | Flutter, Architecture, UI/Auth QA |
@@ -189,12 +189,19 @@ Served as **AI Engineer** building and shipping the production AI backend poweri
 
 ---
 
-## 💼 Internships & Practical Training
+## 💼 Work Experience & Internships
+
+### Full-Time Experience
 
 | Role | Organization | Period | Highlights |
 | :--- | :--- | :--- | :--- |
-| **Software Testing Intern** | SERV5 | Jul 2026 | Functional, negative/edge-case, regression, and UI/UX testing (`Overall Evaluation: Very Good`); audits in [qa-manual-testing-portfolio](https://github.com/ShahdHossam9/qa-manual-testing-portfolio/tree/main/serv5-hub) |
-| **Software Testing Intern** | Delta Soft | Oct 2025 – Feb 2026 | Functional test case execution, defect documentation, UI/usability checks, and regression verification |
+| **AI Engineer & Software QA Engineer** | SERV5 | Jul 2026 – Present | Production Python/FastAPI AI engineering (*Discover Islam* Hybrid RAG, Multi-LLM-as-Judge, 5-lang & video/photos pipelines; *Mashi Real Estate WhatsApp AI* with DeepSeek/OpenAI) alongside E2E QA & API/CI-CD/DB audits across *Pizza Plaza*, *Serv5 Hub*, and *Serv5 Web* |
+| **Software QA Engineer** | Delta Soft | Oct 2025 – Feb 2026 | Functional test case execution, defect documentation, UI/usability checks, and regression verification |
+
+### Internships & Practical Training
+
+| Role | Organization | Period | Highlights |
+| :--- | :--- | :--- | :--- |
 | **Data Science Intern** | ElectroRAI | Sep 2024 – Oct 2024 | Applied Python, Linux systems, computer vision, and machine learning concepts to robotics & visual data analysis |
 | **Computer Vision Intern** | ITI (Creativa Mansoura) | Jul 2024 – Sep 2024 | Intensive 150-hour Computer Vision & ML program ([Certificate](./certificates/01_ITI_Computer_Vision_150hrs.jpg)) |
 
