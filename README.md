@@ -174,7 +174,7 @@ Served as **AI Engineer** building and shipping the production AI backend poweri
 | :--- | :--- | :--- |
 | [MindscapeAPP](https://github.com/ShahdHossam9/MindscapeAPP) | **Graduation Project (Grade: A+)** — AI-Based Diagnostics & VR Therapy for Mental Health Care: developed interactive 3D clinic scenes, UI, object interactions, and scene navigation in Unity & C# (team AI module in [Mindscape-ChatBot](https://github.com/Mindscape-Team/Mindscape-ChatBot)). | Unity 3D, C#, VR Therapy App |
 | [branch-management-prototype](https://github.com/ShahdHossam9/branch-management-prototype) | Multi-branch inventory and invoicing domain prototype with unit tests. | Python, Domain Modeling, Unit Testing |
-| [serv5-hub-app](https://github.com/ShahdHossam9/serv5-hub-app) | Flutter application with architecture documentation and UI/Auth QA audits (detailed QA reports linked in [qa-manual-testing-portfolio](https://github.com/ShahdHossam9/qa-manual-testing-portfolio)). | Flutter, Architecture, UI/Auth QA |
+| **Serv5 Hub** *(private codebase)* | Flutter application — UI/Auth and architecture QA audits documented in [qa-manual-testing-portfolio](https://github.com/ShahdHossam9/qa-manual-testing-portfolio). | Flutter, Architecture, UI/Auth QA |
 
 ### 📊 Selected Academic & Practice Highlights (ML, NLP & EDA Summaries)
 
